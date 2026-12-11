@@ -1,0 +1,1 @@
+# https-github.com-Mak5er-AirCard-iOS-releases-tag-v1.3.2
